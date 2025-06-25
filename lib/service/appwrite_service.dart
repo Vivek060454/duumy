@@ -35,15 +35,13 @@ class AppwriteService {
       collectionId: collectionId,
       documentId: ID.unique(),
       data: {
-        'fileId': file.$id,  // File ID from storage
-        'name': name,        // Song name/title
+        'fileId': file.$id, // File ID from storage
+        'name': name, // Song name/title
       },
     );
   }
 
-
-
-    Future<List<SongModel>> getSongs() async {
+  Future<List<SongModel>> getSongs() async {
     final docs = await _databases.listDocuments(
       databaseId: databaseId,
       collectionId: collectionId,
