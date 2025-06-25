@@ -38,6 +38,7 @@ class AppwriteService {
         'fileId': file.$id, // File ID from storage
         'name': name, // Song name/title
       },
+
     );
   }
 
