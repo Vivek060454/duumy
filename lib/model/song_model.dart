@@ -2,7 +2,7 @@ class SongModel {
   final String? fileId;
   final String? name;
 
-  SongModel({this.fileId,this.name});
+  SongModel({this.fileId, this.name});
 
   factory SongModel.fromMap(Map<String, dynamic> map) {
     return SongModel(
